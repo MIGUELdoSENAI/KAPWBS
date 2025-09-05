@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ben & Jerry's — Nossas Lojas</title>
+  <link href="https://fonts.googleapis.com/css2?family=Chewy&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Fonte cursive apenas para os links do menu */
+    nav ul li a {
+      font-family: 'Chewy', cursive;
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <!-- Logo como imagem -->
+      <a href="index.html" class="logo" aria-label="Ben & Jerry's Home">
+        <img src="https://logos-world.net/wp-content/uploads/2023/06/Ben-and-Jerrys-Logo.png" alt="Ben & Jerry's Logo" style="height:120px;">
+      </a>
+      <input id="menu" type="checkbox" class="menu-toggle" aria-label="Abrir menu" />
+      <label for="menu" class="hamb" aria-hidden="true"><span></span></label>
+      <nav aria-label="principal">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="sabores.html">Sabores</a></li>
+          <li><a href="historia.html">Nossa história</a></li>
+          <li><a href="impacto.html">Impacto</a></li>
+          <li><a href="lojas.html">Lojas</a></li>
+           <li><a href="ondecomprar.html">Onde Comprar</a></li>
+          <li><a href="contato.html">Contato</a></li>
+         
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container stores" style="padding:3rem 0;">
+      <h2 class="section-title">Encontre Ben & Jerry's por perto</h2>
+      <p class="section-sub">Chegue na vitrine e peça pelos potes com <strong>pedaços imensos</strong>. ;)</p>
+      
+      <div class="store-grid">
+        <!-- São Paulo -->
+        <div class="store">
+          <img src="https://vejasp.abril.com.br/wp-content/uploads/2016/11/jerry009-jpg.jpeg?quality=70&strip=info&w=636&w=800" alt="Loja São Paulo" style="width:100%;border-radius:18px;margin-bottom:1rem;box-shadow:var(--shadow)">
+          <h4>São Paulo</h4>
+          <address>Rua das Nuvens, 123 — Pinheiros<br/>Ter–Dom: 12h às 22h</address>
+        </div>
+
+        <!-- Salvador -->
+        <div class="store">
+          <img src="https://revistadegusta.com/wp-content/uploads/2023/05/7J3A8334.jpg" alt="Loja Salvador" style="width:100%;border-radius:18px;margin-bottom:1rem;box-shadow:var(--shadow)">
+          <h4>Salvador</h4>
+          <address>Av. do Mar, 45 — Barra<br/>Qua–Dom: 13h às 21h</address>
+        </div>
+
+        <!-- Curitiba -->
+        <div class="store">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Ben_%26_Jerry%27s_Shopping_An%C3%A1lia_Franco.jpg/2560px-Ben_%26_Jerry%27s_Shopping_An%C3%A1lia_Franco.jpg" alt="Loja Curitiba" style="width:100%;border-radius:18px;margin-bottom:1rem;box-shadow:var(--shadow)">
+          <h4>Curitiba</h4>
+          <address>Praça do Sol, 80 — Centro<br/>Sex–Dom: 14h às 22h</address>
+        </div>
+
+        <!-- Rio de Janeiro -->
+        <div class="store">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRt1eVV4zKk2r7dz7awYdZKXUISJUdM9IeJFA&s" alt="Loja Rio de Janeiro" style="width:100%;border-radius:18px;margin-bottom:1rem;box-shadow:var(--shadow)">
+          <h4>Rio de Janeiro</h4>
+          <address>Av. Atlântica, 500 — Copacabana<br/>Seg–Dom: 12h às 22h</address>
+        </div>
+
+        <!-- Belo Horizonte -->
+        <div class="store">
+          <img src="https://cdn.bandnewsfmcuritiba.com/band/wp-content/uploads/2019/05/sorvete.jpg" alt="Loja Belo Horizonte" style="width:100%;border-radius:18px;margin-bottom:1rem;box-shadow:var(--shadow)">
+          <h4>Belo Horizonte</h4>
+          <address>Rua das Gerais, 75 — Savassi<br/>Ter–Dom: 12h às 21h</address>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container foot">
+      <div class="copy">© 2025 Ben & Jerry's — Todos os direitos reservados</div>
+    </div>
+  </footer>
+</body>
+</html>

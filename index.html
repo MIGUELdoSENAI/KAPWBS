@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ben & Jerry's — sorvetes com alma</title>
+  <meta name="description" content="Ben & Jerry's — sorvetes com alma. Sabores criativos, ingredientes do bem e um mundo mais doce."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chewy&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    /* FONTES */
+    nav a, .section-title, .section-sub { font-family: 'Chewy', cursive; }
+
+    /* HERO */
+    .hero { padding: 2rem 1rem; }
+    .hero .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; }
+    .hero-text { flex: 1; min-width: 280px; padding-right: 2rem; }
+    .hero-text h1 { font-family: 'Chewy', cursive; font-size: 2rem; margin: 1rem 0; }
+    .hero-text p { font-family: 'Nunito', sans-serif; line-height: 1.5; margin-bottom: 1rem; }
+    .cta .btn { margin-right: 1rem; }
+
+    /* BANNER ROTATIVO */
+    .flavor-carousel {
+      position: relative;
+      width: 320px;
+      height: 380px;
+      overflow: hidden;
+      border-radius: 12px;
+      background: #fff;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      border: 3px solid #111;
+      flex: 0 0 320px;
+      margin-top: 0;
+    }
+    .flavor-slide {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      top: 0;
+      left: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      animation: slideAnimation 36s infinite;
+      padding: 1.5rem;
+      text-align: center;
+    }
+    .flavor-slide img { width: 180px; height: 180px; border-radius: 50%; object-fit: cover; margin-bottom: 1rem; border: 3px solid #111; }
+    .flavor-slide h4 { font-size: 1.4rem; font-weight: bold; margin-bottom: 0.5rem; color: #333; font-family: 'Chewy', cursive; }
+    .flavor-slide .flavor-desc { font-size: 0.9rem; color: #666; margin-bottom: 0.5rem; }
+    .flavor-tag { display: inline-block; padding: 0.3rem 0.8rem; border-radius: 1rem; font-size: 0.8rem; font-weight: bold; background: #FFDA79; }
+
+    /* Animações por slide */
+    .flavor-slide:nth-child(1) { animation-delay: 0s; }
+    .flavor-slide:nth-child(2) { animation-delay: 4s; }
+    .flavor-slide:nth-child(3) { animation-delay: 8s; }
+    .flavor-slide:nth-child(4) { animation-delay: 12s; }
+    .flavor-slide:nth-child(5) { animation-delay: 16s; }
+    .flavor-slide:nth-child(6) { animation-delay: 20s; }
+    .flavor-slide:nth-child(7) { animation-delay: 24s; }
+    .flavor-slide:nth-child(8) { animation-delay: 28s; }
+    .flavor-slide:nth-child(9) { animation-delay: 32s; }
+
+    @keyframes slideAnimation { 0%, 10% { opacity: 1; } 12%, 100% { opacity: 0; } }
+
+    /* CARDS DE SABOR */
+    .card img.thumb { width: 100%; height: 150px; object-fit: cover; border-bottom: 3px solid #111; border-top-left-radius: var(--radius); border-top-right-radius: var(--radius); }
+
+    /* RESPONSIVIDADE */
+    @media (max-width: 1024px) {
+      .hero .wrap { flex-direction: column; }
+      .hero-text { padding-right: 0; margin-bottom: 2rem; }
+      .flavor-carousel { width: 280px; height: 340px; }
+      .flavor-slide img { width: 150px; height: 150px; }
+    }
+    @media (max-width: 480px) {
+      .flavor-carousel { width: 240px; height: 300px; }
+      .flavor-slide img { width: 120px; height: 120px; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="index.html" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden">Ir para conteúdo</a>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container nav">
+      <a href="index.html" class="logo" aria-label="Ben & Jerry's Home">
+        <img src="https://logos-world.net/wp-content/uploads/2023/06/Ben-and-Jerrys-Logo.png" alt="Ben & Jerry's Logo" style="height:120px; width:auto;">
+      </a>
+      <input id="menu" type="checkbox" class="menu-toggle" aria-label="Abrir menu" />
+      <label for="menu" class="hamb" aria-hidden="true"><span></span></label>
+      <nav aria-label="principal">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="sabores.html">Sabores</a></li>
+          <li><a href="historia.html">Nossa história</a></li>
+          <li><a href="impacto.html">Impacto</a></li>
+          <li><a href="lojas.html">Lojas</a></li>
+           <li><a href="ondecomprar.html">Onde Comprar</a></li>
+          <li><a href="contato.html">Contato</a></li>
+          
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero sky clouds">
+      <div class="container wrap">
+        <div class="hero-text">
+          <div class="pill wobble" aria-hidden="true">🍦 <strong>Novidade:</strong> Sextou com promoção!!</div>
+          <h1>Sorvetes Ben & Jerry's.<br/>Vai um pedaçudo hoje?.</h1>
+          <p>
+            A Ben & Jerry's nasce para misturar alegria, ingredientes do bem e um toque
+            rebelde. Sabores criativos, cremosidade absurda e um compromisso
+            real com pessoas e planeta.
+          </p>
+          <div class="cta">
+            <a class="btn" href="sabores.html">Explorar sabores</a>
+            <a class="btn outline" href="impacto.html">Nosso impacto</a>
+          </div>
+        </div>
+
+        <!-- BANNER HERO -->
+        <div class="flavor-carousel">
+          <div class="flavor-slide">
+            <img src="https://www.benandjerrys.ca/files/live/sites/systemsite/files/CA%20Specific%20Assets/Flavors/Product%20Assets/Cherry%20Garcia%20Non-Dairy/can-eng-non-dairy-cherry-garcia-detail-open.png" alt="Cherry Garcia">
+            <h4>Cherry Garcia</h4>
+            <div class="flavor-desc">cremoso com cerejas e chocolate</div>
+            <span class="flavor-tag">FRUTA</span>
+          </div>
+          <div class="flavor-slide">
+            <img src="https://www.benandjerrys.ca/files/live/sites/systemsite/files/CA%20Specific%20Assets/Flavors/Product%20Assets/Chocolate%20Chip%20Cookie%20Dough%20Non-Dairy/can-eng-non-dairy-chocolate-chip-cookie-dough-detail-open.png" alt="Chocolate Chip Cookie Dough">
+            <h4>Chocolate Chip Cookie Dough</h4>
+            <div class="flavor-desc">massa de biscoito com chocolate</div>
+            <span class="flavor-tag">DOCE</span>
+          </div>
+          <div class="flavor-slide">
+            <img src="https://www.benandjerrys.ca/files/live/sites/systemsite/files/CA%20Specific%20Assets/Flavors/Product%20Assets/Chocolate%20Fudge%20Brownie%20Non-Dairy/can-eng-non-dairy-chocolate-fudge-brownie-detail-open.png" alt="Chocolate Fudge Brownie">
+            <h4>Chocolate Fudge Brownie</h4>
+            <div class="flavor-desc">chocolate com pedaços de brownie</div>
+            <span class="flavor-tag">CHOCOLATE</span>
+          </div>
+          <div class="flavor-slide">
+            <img src="https://www.benandjerrys.ca/files/live/sites/systemsite/files/CA%20Specific%20Assets/Flavors/Product%20Assets/Phish%20Food%20Ice%20Cream/phish-food-bulk-detail.png" alt="Phish Food">
+            <h4>Phish Food</h4>
+            <div class="flavor-desc">chocolate com caramelo, marshmallow e peixinhos</div>
+            <span class="flavor-tag">CHOCOLATE</span>
+          </div>
+          <div class="flavor-slide">
+            <img src="https://www.benandjerrys.ca/files/live/sites/systemsite/files/CA%20Specific%20Assets/Flavors/Product%20Assets/Chunky%20Monkey%20Ice%20Cream/chunky-monkey-bulk-detail.png" alt="Chunky Monkey">
+            <h4>Chunky Monkey</h4>
+            <div class="flavor-desc">banana com nozes e chocolate</div>
+            <span class="flavor-tag">FRUTA</span>
+          </div>
+          <div class="flavor-slide">
+            <img src="https://www.benandjerrys.ca/files/live/sites/systemsite/files/CA%20Specific%20Assets/Flavors/Product%20Assets/Strawberry%20Cheesecake%20Ice%20Cream/strawberry-cheesecake-bulk-detail.png" alt="Strawberry Cheesecake">
+            <h4>Strawberry Cheesecake</h4>
+            <div class="flavor-desc">cheesecake com morango e biscoito crocante</div>
+            <span class="flavor-tag">FRUTA</span>
+          </div>
+          <div class="flavor-slide">
+            <img src="https://www.benandjerrys.ca/files/live/sites/systemsite/files/CA%20Specific%20Assets/Flavors/Product%20Assets/The%20Tonight%20Dough%20Ice%20Cream/can-eng-tonight-dough-detail-open%20(1).png" alt="The Tonight Dough">
+            <h4>The Tonight Dough</h4>
+            <div class="flavor-desc">caramelo e chocolate com massa de biscoito</div>
+            <span class="flavor-tag">DOCE</span>
+          </div>
+          <div class="flavor-slide">
+            <img src="https://www.benandjerrys.ca/files/live/sites/systemsite/files/CA%20Specific%20Assets/Flavors/Product%20Assets/Half%20Baked%20Ice%20Cream/can-eng-half-baked-detail-open%20(2).png" alt="Half Baked">
+            <h4>Half Baked</h4>
+            <div class="flavor-desc">massa de biscoito e brownie com chocolate</div>
+            <span class="flavor-tag">DOCE</span>
+          </div>
+          <div class="flavor-slide">
+            <img src="https://www.benandjerrys.ca/files/live/sites/systemsite/files/CA%20Specific%20Assets/Flavors/Product%20Assets/Peanut%20Butter%20Half%20Baked%20Ice%20Cream/can-eng-peanut-butter-half-baked-detail-open.png" alt="Peanut Butter Cup">
+            <h4>Peanut Butter Cup</h4>
+            <div class="flavor-desc">chocolate com manteiga de amendoim</div>
+            <span class="flavor-tag">DOCE</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p style="text-align:center; padding:1rem; font-family:Nunito, sans-serif;">&copy; 2025 Ben & Jerry's. Todos os direitos reservados.</p>
+  </footer>
+</body>
+</html>

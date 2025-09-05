@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ben & Jerry's — Contato</title>
+  <link href="https://fonts.googleapis.com/css2?family=Chewy&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Fonte cursive apenas para os links do menu */
+    nav ul li a {
+      font-family: 'Chewy', cursive;
+      font-weight: 700;
+    }
+
+    /* Popup customizado */
+    #popup-msg {
+      position: fixed;
+      bottom: 30px;
+      left: 50%;
+      transform: translateX(-50%) translateY(50px);
+      background: var(--blue);
+      color: #fff;
+      padding: 1rem 1.5rem;
+      border-radius: 16px;
+      box-shadow: var(--shadow);
+      font-weight: 700;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.4s, transform 0.4s;
+      z-index: 1000;
+      text-align: center;
+      max-width: 90%;
+    }
+
+    #popup-msg.show {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateX(-50%) translateY(0);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <!-- Logo como imagem -->
+      <a href="index.html" class="logo" aria-label="Ben & Jerry's Home">
+        <img src="https://logos-world.net/wp-content/uploads/2023/06/Ben-and-Jerrys-Logo.png" alt="Ben & Jerry's Logo" style="height:120px;">
+      </a>
+      <input id="menu" type="checkbox" class="menu-toggle" aria-label="Abrir menu" />
+      <label for="menu" class="hamb" aria-hidden="true"><span></span></label>
+      <nav aria-label="principal">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="sabores.html">Sabores</a></li>
+          <li><a href="historia.html">Nossa história</a></li>
+          <li><a href="impacto.html">Impacto</a></li>
+          <li><a href="lojas.html">Lojas</a></li>
+          <li><a href="ondecomprar.html">Onde Comprar</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container" style="padding:3rem 0;">
+      <h2 class="section-title">Fale com a gente</h2>
+      <p class="section-sub">Quer sugerir um sabor ou enviar uma mensagem? Escreve pra Ben & Jerry's que a gente responde rapidinho 🍨</p>
+
+      <form id="contact-form" action="#" method="get" style="background:#fff;border:3px solid #111;border-radius:18px;padding:1rem;box-shadow:var(--shadow);max-width:720px;margin-top:2rem;">
+        <div style="display:grid;gap:1rem;grid-template-columns:1fr 1fr">
+          <label>Nome<br/>
+            <input required name="nome" type="text" style="width:100%;padding:.7rem;border:3px solid #111;border-radius:12px" />
+          </label>
+          <label>Email<br/>
+            <input required name="email" type="email" style="width:100%;padding:.7rem;border:3px solid #111;border-radius:12px" />
+          </label>
+        </div>
+        <label>Mensagem<br/>
+          <textarea required name="mensagem" rows="5" style="width:100%;padding:.7rem;border:3px solid #111;border-radius:12px"></textarea>
+        </label>
+        <button type="submit" class="btn" style="margin-top:.7rem">Enviar</button>
+      </form>
+
+      <div class="store-grid" style="margin-top:3rem;gap:2rem;">
+        <div class="store">
+          <img src="https://thumbs.dreamstime.com/b/ben-e-jerry-loja-de-gelado-s-80833900.jpg" alt="Contato São Paulo" style="width:100%;border-radius:18px;margin-bottom:1rem;box-shadow:var(--shadow)">
+          <h4>Central de Atendimento — São Paulo</h4>
+          <address>Email: contato@Ben & Jerry's.com<br/>Telefone: (11) 1234-5678</address>
+        </div>
+        <div class="store">
+          <img src="https://www.leblog.com.br/wp-content/uploads/2014/09/ben1.jpg" alt="Contato Salvador" style="width:100%;border-radius:18px;margin-bottom:1rem;box-shadow:var(--shadow)">
+          <h4>Central de Atendimento — Salvador</h4>
+          <address>Email: salvador@Ben & Jerry's.com<br/>Telefone: (71) 9876-5432</address>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container foot">
+      <div class="copy">© 2025 Ben & Jerry's — Todos os direitos reservados</div>
+    </div>
+  </footer>
+
+  <!-- Popup HTML -->
+  <div id="popup-msg" class="popup-hidden">
+    <p>Mensagem enviada! Você receberá a resposta por email em breve.</p>
+  </div>
+
+  <!-- Script para popup -->
+  <script>
+    const form = document.getElementById("contact-form");
+    const popup = document.getElementById("popup-msg");
+
+    form.addEventListener("submit", function(e) {
+      e.preventDefault(); // evita envio real
+      form.reset(); // limpa os campos
+
+      // mostra popup
+      popup.classList.add("show");
+
+      // some depois de 3 segundos
+      setTimeout(() => {
+        popup.classList.remove("show");
+      }, 3000);
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ben & Jerry's — Onde Comprar</title>
+  <meta name="description" content="Descubra onde comprar os deliciosos sorvetes Ben & Jerry's."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chewy&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    :root{
+      --blue:#2d7cf6;
+      --blue-dark:#215fcc;
+      --shadow:0 8px 24px rgba(0,0,0,.12);
+      --shadow-strong:0 12px 28px rgba(0,0,0,.18);
+      --radius:22px;
+      --transition:.3s ease;
+    }
+
+    body{
+      margin:0;
+      font-family:"Nunito", sans-serif;
+      background:#bfe7ff;
+      color:#111;
+    }
+
+    .container{
+      width:min(1100px,92%);
+      margin-inline:auto;
+      padding:2rem 0;
+    }
+
+    /* HEADER */
+    .nav{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      margin-bottom:2rem;
+    }
+    .nav ul{
+      list-style:none;
+      display:flex;
+      gap:1rem;
+      padding:0;
+      margin:0;
+    }
+    .nav a{
+      text-decoration:none;
+      color:#111;
+      font-family:"Chewy", cursive;
+      font-weight:700;
+    }
+
+    h1{
+      font-family:"Chewy", cursive;
+      text-align:center;
+      font-size:2.5rem;
+      margin-bottom:1rem;
+      text-shadow:0 2px #fff;
+    }
+
+    p.subtitle{
+      text-align:center;
+      color:#334;
+      opacity:.9;
+      margin-bottom:3rem;
+    }
+
+    /* Grid de lojas */
+    .store-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:2rem;
+    }
+    .store-card{
+      background:#fff;
+      border:3px solid #111;
+      border-radius:var(--radius);
+      padding:1.5rem;
+      box-shadow:var(--shadow);
+      text-align:center;
+      transition:var(--transition);
+      position:relative;
+      overflow:hidden;
+    }
+    .store-card:hover{
+      transform:translateY(-6px);
+      box-shadow:var(--shadow-strong);
+    }
+    .store-card h3{
+      font-family:"Chewy", cursive;
+      margin-bottom:.5rem;
+    }
+    .store-card p{
+      margin-bottom:1.5rem;
+    }
+
+    /* Botão fade + float */
+    .btn-buy{
+      display:inline-block;
+      background:var(--blue);
+      color:#fff;
+      text-decoration:none;
+      font-weight:800;
+      padding:.9rem 1.2rem;
+      border-radius:16px;
+      box-shadow:var(--shadow);
+      transition:var(--transition);
+      animation:fadeFloat 5s ease-in-out;
+      opacity:0;
+      animation-fill-mode:forwards;
+    }
+    .btn-buy:hover{
+      background:var(--blue-dark);
+      transform:translateY(-4px) scale(1.05);
+      box-shadow:var(--shadow-strong);
+    }
+    @keyframes fadeFloat{
+      0% {opacity:0; transform:translateY(0);}
+      50% {opacity:1; transform:translateY(-6px);}
+      100% {opacity:1; transform:translateY(0);}
+    }
+
+    /* FOOTER */
+    footer{
+      text-align:left;
+      padding:1rem;
+      font-family:Nunito, sans-serif;
+    }
+
+    /* RESPONSIVIDADE */
+    @media (max-width: 1024px){
+      h1{font-size:2rem;}
+    }
+    @media (max-width: 480px){
+      h1{font-size:1.8rem;}
+    }
+  </style>
+</head>
+<body>
+
+  <a class="skip-link" href="#main" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden">Ir para conteúdo</a>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container nav">
+      <a href="index.html" class="logo" aria-label="Ben & Jerry's Home">
+        <img src="https://logos-world.net/wp-content/uploads/2023/06/Ben-and-Jerrys-Logo.png" alt="Ben & Jerry's Logo" style="height:120px; width:auto;">
+      </a>
+      <nav aria-label="principal">
+        <ul>
+          <li><a href="sabores.html">Sabores</a></li>
+          <li><a href="historia.html">Nossa história</a></li>
+          <li><a href="impacto.html">Impacto</a></li>
+          <li><a href="lojas.html">Lojas</a></li>
+          <li><a href="ondecomprar.html">Onde Comprar</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <h1>Onde Comprar</h1>
+    <p class="subtitle">Clique nos botões para visitar sites que vendem nossos deliciosos sorvetes!</p>
+
+    <div class="store-grid">
+      <div class="store-card">
+        <h3>Pão de Açúcar </h3>
+        <p>Compre online diretamente do Pão de Açúcar.</p>
+        <a href="https://www.paodeacucar.com/busca?terms=Ben%20&%20jerry%27s" target="_blank" class="btn-buy">Comprar</a>
+      </div>
+
+      <div class="store-card">
+        <h3>Carrefour</h3>
+        <p>Disponível em várias unidades físicas e online.</p>
+        <a href="https://mercado.carrefour.com.br/busca/ben%20%26%20jerry's" target="_blank" class="btn-buy">Comprar</a>
+      </div>
+
+      <div class="store-card">
+        <h3>Zona Sul</h3>
+        <p>Encomende seu produto com entrega rápida.</p>
+        <a href="https://www.zonasul.com.br/ben%20%26%20jerry's?%20jerry%27s&_q=ben%20&map=ft" target="_blank" class="btn-buy">Comprar</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2025 Ben & Jerry's. Todos os direitos reservados.
+  </footer>
+
+</body>
+</html>
